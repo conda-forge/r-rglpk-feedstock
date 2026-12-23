@@ -3,7 +3,7 @@
 
 package:
   name: r-rglpk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -15,7 +15,7 @@ source:
     - patches/0002-minimal-ucrt-libs.patch
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
